@@ -9,4 +9,4 @@
 PRODUCT="${PRODUCT:-Finnix}"
 PRODUCT_ID="${PRODUCT_ID:-finnix}"
 VERSION="${VERSION:-dev}"
-CODENAME="${CODENAME:-Fond du Lac}"
+CODENAME="${CODENAME:-Ashland}"
